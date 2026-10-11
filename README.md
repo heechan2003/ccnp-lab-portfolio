@@ -13,6 +13,7 @@ faults have to be found from the symptoms.
 | [IGP](labs/encor/igp/) | OSPFv2/v3, multiple areas, summarization, filtering | 3.2.a–b |
 | [BGP](labs/encor/bgp/) | eBGP peering, best path selection, PBR | 3.2.c–d |
 | [IP Services](labs/encor/ip-services/) | HSRP, VRRP, PAT, static NAT | 3.3.b–c |
+| [Multicast](labs/encor/multicast/) | PIM sparse mode, static RP, RPF, shared and source trees | 3.3.d |
 | [Automation](labs/encor/automation/) | EEM applets for data collection, troubleshooting and configuration | 6.6 |
 
 ## ENARSI 300-410
