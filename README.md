@@ -14,6 +14,7 @@ faults have to be found from the symptoms.
 | [BGP](labs/encor/bgp/) | eBGP peering, best path selection, PBR | 3.2.c–d |
 | [IP Services](labs/encor/ip-services/) | HSRP, VRRP, PAT, static NAT | 3.3.b–c |
 | [Multicast](labs/encor/multicast/) | PIM sparse mode, static RP, RPF, shared and source trees | 3.3.d |
+| [Assurance](labs/encor/assurance/) | IP SLA with route tracking, syslog, SNMP, Flexible NetFlow, ERSPAN | 4.1–4.4 |
 | [Automation](labs/encor/automation/) | EEM applets for data collection, troubleshooting and configuration | 6.6 |
 
 ## ENARSI 300-410
@@ -38,7 +39,9 @@ The lab then appears in the web UI. (The UI's own Import expects a `.zip`, so zi
 |---|---|---|
 | Switches | `i86bi-linux-l2-adventerprisek9-15.1a.bin` | any IOL **L2** image, any version. An L3/router image will not — the Layer 2 lab needs switchports |
 | Routers | `i86bi-linux-l3-jk9s-15.0.1.bin` | any IOL **L3** image. 15.0.1 predates OSPFv3 address-family syntax, so the IGP lab uses `ipv6 router ospf` |
+| IOS-XE router | `csr1000vng-universalk9.16.12.05-serial` | a recent CSR1000v image; 16.12.05 is the one tested. IOL will not stand in — it has no NETCONF, RESTCONF or SPAN of any kind |
 | Test hosts | VPCS | ships with EVE-NG, nothing to obtain |
+| Linux hosts | `linux-alpine-3.24` | any Linux image with `curl`, `ssh`, `tcpdump` and `python3` |
 
 Cisco images are not distributed here. If your filename differs the topology still
 imports — retarget the node image in the EVE UI and it boots.
@@ -49,4 +52,4 @@ configuration. Working the config out from the requirements is the exercise.
 ---
 
 **Environment:** EVE-NG 6.2 on a home server — Cisco IOL L2/L3 (15.x) and CSR1000v
-(IOS-XE 16.12) images, VPCS test hosts.
+(IOS-XE 16.12) images, VPCS and Alpine Linux hosts.
