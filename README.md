@@ -15,6 +15,7 @@ faults have to be found from the symptoms.
 | [IP Services](labs/encor/ip-services/) | HSRP, VRRP, PAT, static NAT | 3.3.b–c |
 | [Multicast](labs/encor/multicast/) | PIM sparse mode, static RP, RPF, shared and source trees | 3.3.d |
 | [Assurance](labs/encor/assurance/) | IP SLA with route tracking, syslog, SNMP, Flexible NetFlow, ERSPAN | 4.1–4.4 |
+| [Programmability](labs/encor/programmability/) | NETCONF, RESTCONF reads and writes, response codes | 4.6, 5.3, 6.2, 6.5 |
 | [Automation](labs/encor/automation/) | EEM applets for data collection, troubleshooting and configuration | 6.6 |
 
 ## ENARSI 300-410
