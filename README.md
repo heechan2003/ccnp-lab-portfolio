@@ -10,6 +10,7 @@ faults have to be found from the symptoms.
 | Lab | Covers | Objectives |
 |---|---|---|
 | [QoS](labs/encor/qos-interpret/) | MQC classification, re-marking, policing, shaping and queueing, read back from the device | 1.4 |
+| [Virtualization](labs/encor/virtualization/) | VRF-lite, GRE and IPsec VTI tunnels across a shared provider | 2.2.a–b |
 | [Layer 2](labs/encor/layer2/) | VLANs, trunking, EtherChannel, STP/MST | 3.1.a–c |
 | [IGP](labs/encor/igp/) | OSPFv2/v3, multiple areas, summarization, filtering | 3.2.a–b |
 | [BGP](labs/encor/bgp/) | eBGP peering, best path selection, PBR | 3.2.c–d |
@@ -17,6 +18,7 @@ faults have to be found from the symptoms.
 | [Multicast](labs/encor/multicast/) | PIM sparse mode, static RP, RPF, shared and source trees | 3.3.d |
 | [Assurance](labs/encor/assurance/) | IP SLA with route tracking, syslog, SNMP, Flexible NetFlow, ERSPAN | 4.1–4.4 |
 | [Programmability](labs/encor/programmability/) | NETCONF, RESTCONF reads and writes, response codes | 4.6, 5.3, 6.2, 6.5 |
+| [Security](labs/encor/security/) | SSH and VTY access, AAA with local fallback, extended ACLs, CoPP | 5.1.a–b, 5.2.a–b |
 | [Automation](labs/encor/automation/) | EEM applets for data collection, troubleshooting and configuration | 6.6 |
 
 ## ENARSI 300-410
