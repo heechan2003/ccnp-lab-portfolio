@@ -20,6 +20,7 @@ faults have to be found from the symptoms.
 | [Programmability](labs/encor/programmability/) | NETCONF, RESTCONF reads and writes, response codes | 4.6, 5.3, 6.2, 6.5 |
 | [Security](labs/encor/security/) | SSH and VTY access, AAA with local fallback, extended ACLs, CoPP | 5.1.a–b, 5.2.a–b |
 | [Automation](labs/encor/automation/) | EEM applets for data collection, troubleshooting and configuration | 6.6 |
+| [Mega Lab](labs/encor/megalab/) | Campus, gateways, eBGP edge, NAT and device security working together | 3.1–3.3, 5.1–5.2 |
 
 ## ENARSI 300-410
 
